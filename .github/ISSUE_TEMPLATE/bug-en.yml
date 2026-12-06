@@ -1,0 +1,26 @@
+name: Report a problem (English)
+description: Something did not work as expected in PoweR OS.
+title: '[Bug] '
+body:
+  - type: input
+    id: version
+    attributes:
+      label: PoweR OS version
+      placeholder: The version shown in Settings or on the download page.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What did you try, and what happened?
+      description: Please also explain what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Describe the steps, if you remember them.
+  - type: textarea
+    id: context
+    attributes:
+      label: Computer details and optional screenshots
+      description: Tell us whether you use a PC or a VM. Remove personal data and credentials before attaching screenshots.

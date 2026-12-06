@@ -1,0 +1,26 @@
+name: Contar un problema
+description: Algo no funcionó como esperabas en PoweR OS.
+title: '[Error] '
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versión de PoweR OS
+      placeholder: La que aparece en Ajustes o en la descarga.
+  - type: textarea
+    id: problem
+    attributes:
+      label: ¿Qué intentaste hacer y qué pasó?
+      description: Contanos también qué esperabas que ocurriera.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: ¿Cómo podemos repetirlo?
+      description: Si lo recordás, describí los pasos.
+  - type: textarea
+    id: context
+    attributes:
+      label: Equipo y capturas opcionales
+      description: Indicá si usás una VM o una PC. Ocultá datos personales y credenciales en las capturas.

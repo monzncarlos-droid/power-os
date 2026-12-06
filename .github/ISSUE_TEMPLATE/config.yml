@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Preguntas, ideas y experiencias / Questions and feedback
+    url: https://github.com/monzncarlos-droid/power-os/discussions
+    about: No necesitás ser una persona técnica. Contanos tu experiencia en español o inglés.
+  - name: Descargar la beta / Download the beta
+    url: https://poweros.powercm-software.com/#descargar
+    about: Descargas oficiales, requisitos e instrucciones de instalación.
